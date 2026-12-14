@@ -2,7 +2,7 @@
 
 **I build the infrastructure that makes AI agents safe and cheap to run in production, mostly in Rust.**
 
-Founder of [Neul Labs](https://www.neullabs.com) · St Andrews, Scotland · 18+ years shipping production systems · 6 companies founded · ML systems serving 100M+ users at Hike · 90+ provisional patent filings · IIT Delhi, ASU
+Founder of [Neul Labs](https://www.neullabs.com) · St Andrews, Scotland · 18+ years shipping production systems · 3 startups founded · ML systems serving 100M+ users at Hike · IIT Delhi, ASU
 
 Author of [**AI for Everyday Automation**](https://www.packtpub.com/en-us/product/ai-for-everyday-automation-9781808089800) (Packt, 2026)
 
