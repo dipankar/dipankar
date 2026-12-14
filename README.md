@@ -4,6 +4,8 @@
 
 Founder of [Neul Labs](https://www.neullabs.com) · St Andrews, Scotland · 18+ years shipping production systems · 6 companies founded · ML systems serving 100M+ users at Hike · 90+ provisional patent filings · IIT Delhi, ASU
 
+Author of [**AI for Everyday Automation**](https://www.packtpub.com/en-us/product/ai-for-everyday-automation-9781808089800) (Packt, 2026)
+
 [dipankar.name](https://www.dipankar.name) · [LinkedIn](https://www.linkedin.com/in/dipankarsarkar) · [Publications](https://scholar.google.com/citations?user=t_ikr2UAAAAJ&hl=en) · [me@dipankar.name](mailto:me@dipankar.name)
 
 ---
@@ -32,6 +34,7 @@ These ship under [**Tokenshore**](https://github.com/tokenshore), a software fac
 - **Hike Messenger**: led ML systems serving 100M+ users.
 - **[Kwippy](https://github.com/kwippy-com)**: one of the largest microblogging networks of its time, built around IM status messages.
 - **Aveni** (2025–26): Principal AI Architect.
+- **Author, [*AI for Everyday Automation*](https://www.packtpub.com/en-us/product/ai-for-everyday-automation-9781808089800)** (Packt, 2026): seven practical AI workflows for emails, meetings, research, reports and spreadsheets. Every workflow is packaged as an installable skill in the [companion repo](https://github.com/PacktPublishing/AI-For-Everyday-Automation).
 - Author of *Nginx 1 Web Server Implementation Cookbook* (Packt, 2011).
 
 ## Work with me
