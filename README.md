@@ -6,7 +6,7 @@ Founder of [Neul Labs](https://www.neullabs.com) · St Andrews, Scotland · 18+ 
 
 Author of [**AI for Everyday Automation**](https://www.packtpub.com/en-us/product/ai-for-everyday-automation-9781808089800) (Packt, 2026)
 
-[dipankar.name](https://www.dipankar.name) · [LinkedIn](https://www.linkedin.com/in/dipankarsarkar) · [Publications](https://scholar.google.com/citations?user=t_ikr2UAAAAJ&hl=en) · [me@dipankar.name](mailto:me@dipankar.name)
+[dipankar.name](https://www.dipankar.name) · [LinkedIn](https://www.linkedin.com/in/dipankarsarkar) · [Publications](https://scholar.google.com/citations?user=t_ikr2UAAAAJ&hl=en)
 
 ---
 
@@ -39,6 +39,6 @@ These ship under [**Tokenshore**](https://github.com/tokenshore), a software fac
 
 ## Work with me
 
-- **Investors:** I'm happy to walk through the agent-infrastructure thesis and traction. [Email me](mailto:me@dipankar.name).
+- **Investors:** I'm happy to walk through the agent-infrastructure thesis and traction. Reach me on [LinkedIn](https://www.linkedin.com/in/dipankarsarkar).
 - **Teams shipping AI in production:** [Neul Labs](https://www.neullabs.com) takes on architecture and delivery work.
 - **Open-source contributors:** start with [grite](https://github.com/tokenshore/grite) or [brat](https://github.com/tokenshore/brat). Issues are open.
